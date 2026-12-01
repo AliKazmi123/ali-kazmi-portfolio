@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { BookOpen, ChevronDown, Github } from 'lucide-react'
-import snapshot from './contributions.json'
-import { profile, repositories } from './content'
+import snapshot from '../../data/contributions.json'
+import { profile, repositories } from '../../data/content'
 
 const endpoint = 'https://github-contributions-api.jogruber.de/v4/AliKazmi123'
 const weekdayLabels = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
